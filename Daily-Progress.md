@@ -11,6 +11,7 @@ ImportError: umi_tools requires setuptools 1.1 higher
 I also had trouble installing setuptools and was given a permission error. I have not been able to get around the permission error to install setuptools yet.
 
 When I try to index the example.bam file by following their instruction
+
 samtools index example.bam
 
 I get an error because I don't have the samtools command.
