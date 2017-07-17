@@ -15,3 +15,15 @@ When I try to index the example.bam file by following their instruction
 samtools index example.bam
 
 I get an error because I don't have the samtools command.
+
+```
+Monday 7/17/17
+Genome Research UMI-tools: Created an issue on github to resolve why I haven't been able to install setup.py
+$ python setup.py install --user
+returns a lengthy error ending with 
+IOError: Could not build the egg.
+
+
+
+
+
