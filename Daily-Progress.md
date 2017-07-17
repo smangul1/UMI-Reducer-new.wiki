@@ -1,3 +1,4 @@
+```
 Friday 7/14/17:
 I am having trouble running the Genome Research paper's UMI-tools. After following the INSTALL instructions from their repository I am given the following error:
 
@@ -15,7 +16,7 @@ When I try to index the example.bam file by following their instruction
 samtools index example.bam
 
 I get an error because I don't have the samtools command.
-
+```
 ```
 Monday 7/17/17
 Genome Research UMI-tools: Created an issue on github to resolve why I haven't been able to install setup.py
