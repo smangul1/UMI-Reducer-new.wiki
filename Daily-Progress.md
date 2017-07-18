@@ -26,7 +26,8 @@ IOError: Could not build the egg.
 ```
 ```
 Tuesday 7/18/17
-Determined that my problem is that I don't have permission to update setuptools. Contacted HPC support for help.
+Determined that my problem is that I don't have permission to update setuptools.
+Contacted HPC support for help.
 Continued revising "extract reads" wiki
 ```
 
