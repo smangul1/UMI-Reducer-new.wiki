@@ -23,7 +23,12 @@ Genome Research UMI-tools: Created an issue on github to resolve why I haven't b
 $ python setup.py install --user
 returns a lengthy error ending with 
 IOError: Could not build the egg.
-
+```
+```
+Tuesday 7/18/17
+Determined that my problem is that I don't have permission to update setuptools.
+Continued revising "extract reads" wiki
+```
 
 
 
