@@ -1,4 +1,4 @@
-The tool extractTag.py performs several tasks. First, it splits combined reads according to barcode into separate samples. In this step, the barcode and unique molecular identifier (UMI) sequence replaces the original content of the first line of the fastq format as follows:
+The tool extractTag.py performs several tasks. First, it splits aggregated reads according to barcode into separate samples. In this step, the barcode and unique molecular identifier (UMI) sequence replaces the original content of the first line of the fastq format as follows:
 
 ```
 >UMI_barcode
