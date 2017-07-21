@@ -30,7 +30,13 @@ Determined that my problem is that I don't have permission to update setuptools.
 Contacted HPC support for help.
 Continued revising "extract reads" wiki
 ```
-
-
-
+```
+Wednesday 7/19/17
+Troubleshot umi_tools
+```
+```
+Thursday 7/20/17
+Studied the biological terms from UMI-Reducer extract reads wiki.
+installed umi_tools, but couldn't run commands.
+```
 
