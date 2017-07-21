@@ -39,4 +39,9 @@ Thursday 7/20/17
 Studied the biological terms from UMI-Reducer extract reads wiki.
 installed umi_tools, but couldn't run commands.
 ```
+```
+Friday 7/21/17
+Annotated Reviewer Comments on UMI-Reducer
+Annotated extract reads wiki
+```
 
