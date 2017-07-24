@@ -44,4 +44,42 @@ Friday 7/21/17
 Annotated Reviewer Comments on UMI-Reducer
 Annotated extract reads wiki
 ```
+```
+[garrettp@n2192 UMI-tools]$ python setup.py install
+Extracting in /tmp/tmpIWTp8a
+Now working in /tmp/tmpIWTp8a/setuptools-10.0
+Building a Setuptools egg in /u/home/g/garrettp/CSH_UMI-Tools/UMI-tools
+warning: no files found matching '*.txt' under directory 'tests'
+warning: no files found matching 'entries*' under directory 'setuptools/tests'
+warning: no files found matching '*.zip' under directory 'setuptools/tests/svn_data'
+/u/home/g/garrettp/CSH_UMI-Tools/UMI-tools/setuptools-10.0-py2.7.egg
+running install
+error: can't create or remove files in install directory
+
+The following error occurred while trying to add or remove files in the
+installation directory:
+
+    [Errno 13] Permission denied: '/u/home/s/serghei/anaconda2/lib/python2.7/site-packages/test-easy-install-14953.write-test'
+
+The installation directory you specified (via --install-dir, --prefix, or
+the distutils default setting) was:
+
+    /u/home/s/serghei/anaconda2/lib/python2.7/site-packages/
+
+Perhaps your account does not have write access to this directory?  If the
+installation directory is a system-owned directory, you may need to sign in
+as the administrator or "root" account.  If you do not have administrative
+access to this machine, you may wish to choose a different installation
+directory, preferably one that is listed in your PYTHONPATH environment
+variable.
+
+For information on other options, you may wish to consult the
+documentation at:
+
+  https://pythonhosted.org/setuptools/easy_install.html
+
+Please make the appropriate changes for your system and try again.
+
+
+```
 
