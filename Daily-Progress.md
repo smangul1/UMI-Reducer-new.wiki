@@ -50,7 +50,7 @@ Troubleshot umi_tools
 ```
 ```
 Tuesday 7/25/17
-
+Successfully ran umi_tools dedup on example.bam and logged results
 ```
 
 
