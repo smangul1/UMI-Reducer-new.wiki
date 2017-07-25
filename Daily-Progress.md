@@ -59,7 +59,6 @@ Requirement already satisfied: six in /System/Library/Frameworks/Python.framewor
 Requirement already satisfied: cython>=0.19 in /Users/Owner/Library/Python/2.7/lib/python/site-packages (from umi_tools)
 Requirement already satisfied: pytz>=2011k in /System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python (from pandas>=0.12.0->umi_tools)
 Requirement already satisfied: python-dateutil in /System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python (from pandas>=0.12.0->umi_tools)
-
 ```
 
 
