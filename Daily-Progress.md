@@ -49,16 +49,8 @@ Monday 7/24/17
 Troubleshot umi_tools
 ```
 ```
-Owners-MacBook-Air-2:UMI Owner$ pip install umi_tools
-Requirement already satisfied: umi_tools in /Users/Owner/Library/Python/2.7/lib/python/site-packages
-Requirement already satisfied: pandas>=0.12.0 in /Users/Owner/Library/Python/2.7/lib/python/site-packages (from umi_tools)
-Requirement already satisfied: future in /Users/Owner/Library/Python/2.7/lib/python/site-packages (from umi_tools)
-Requirement already satisfied: setuptools>=1.1 in /System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python (from umi_tools)
-Requirement already satisfied: numpy>=1.7 in /System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python (from umi_tools)
-Requirement already satisfied: six in /System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python (from umi_tools)
-Requirement already satisfied: cython>=0.19 in /Users/Owner/Library/Python/2.7/lib/python/site-packages (from umi_tools)
-Requirement already satisfied: pytz>=2011k in /System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python (from pandas>=0.12.0->umi_tools)
-Requirement already satisfied: python-dateutil in /System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python (from pandas>=0.12.0->umi_tools)
+Owners-MacBook-Air-2:UMI Owner$ umi_tools --help
+-bash: umi_tools: command not found
 ```
 
 
