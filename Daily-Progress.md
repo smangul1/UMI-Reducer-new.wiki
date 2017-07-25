@@ -49,8 +49,8 @@ Monday 7/24/17
 Troubleshot umi_tools
 ```
 ```
-Owners-MacBook-Air-2:UMI Owner$ umi_tools --help
--bash: umi_tools: command not found
+Tuesday 7/25/17
+
 ```
 
 
