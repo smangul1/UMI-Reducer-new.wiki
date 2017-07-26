@@ -52,5 +52,9 @@ Troubleshot umi_tools
 Tuesday 7/25/17
 Successfully ran umi_tools dedup on example.bam and logged results
 ```
-
+```
+Wednesday 7/26/17
+Updated format of raw reads wiki.
+Started researching "A survey of best practices for RNA-seq data analysis"
+```
 
