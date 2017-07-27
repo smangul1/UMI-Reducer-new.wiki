@@ -57,4 +57,8 @@ Wednesday 7/26/17
 Updated format of raw reads wiki.
 Started researching "A survey of best practices for RNA-seq data analysis"
 ```
+```
+Thursday 7/27/17
+Researched samtools rmdup and picard tools
+```
 
