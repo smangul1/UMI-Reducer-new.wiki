@@ -61,4 +61,8 @@ Started researching "A survey of best practices for RNA-seq data analysis"
 Thursday 7/27/17
 Researched samtools rmdup and picard tools
 ```
+```
+Monday 7/31/17
+Studied "A survey of best practices for RNA-seq data analysis"
+```
 
