@@ -65,4 +65,7 @@ Researched samtools rmdup and picard tools
 Monday 7/31/17
 Studied "A survey of best practices for RNA-seq data analysis"
 ```
-
+```
+Tuesday 8/1/17
+Studied "How to deduplicate PCR"
+```
