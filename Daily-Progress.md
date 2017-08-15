@@ -69,3 +69,7 @@ Studied "A survey of best practices for RNA-seq data analysis"
 Tuesday 8/1/17
 Studied "How to deduplicate PCR"
 ```
+```
+Monday 8/14/17
+Updated powerpoint presentation
+```
