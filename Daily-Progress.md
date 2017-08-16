@@ -74,5 +74,9 @@ Monday 8/14/17
 Updated powerpoint presentation
 ```
 ```
+Tuesday 8/15/17
 studied collapsePCRduplicates.py to add option
+```
+```
+Wednesday 8/16/17
 ```
