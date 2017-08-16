@@ -73,3 +73,6 @@ Studied "How to deduplicate PCR"
 Monday 8/14/17
 Updated powerpoint presentation
 ```
+```
+studied collapsePCRduplicates.py to add option
+```
