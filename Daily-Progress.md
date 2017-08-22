@@ -79,4 +79,21 @@ studied collapsePCRduplicates.py to add option
 ```
 ```
 Wednesday 8/16/17
+studied collapsePCRduplicates.py and worked on powerpoint
+```
+```
+Thursday 8/17/17
+studied collapsePCRduplicates.py and worked on powerpoint
+```
+```
+Friday 8/18/17
+Practiced powerpoint
+```
+```
+Sunday 8/20/17
+edited collapsePCRduplicates.py to work with genome research paper example
+```
+```
+Monday 8/21/17
+ran collapsePCRduplicates.py on genome research paper example, but still needs work.
 ```
