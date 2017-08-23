@@ -97,3 +97,7 @@ edited collapsePCRduplicates.py to work with genome research paper example
 Monday 8/21/17
 ran collapsePCRduplicates.py on genome research paper example, but still needs work.
 ```
+```
+Tuesday 8/22/17
+Troubleshot collapsePCRduplicates.py
+```
