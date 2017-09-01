@@ -1,7 +1,8 @@
 # Tools used with UMI-Reducer
 
 ## Samtools
-### Installation:
+### How to install:
+
 
 
 ## Pysam
