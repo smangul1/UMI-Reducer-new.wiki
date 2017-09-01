@@ -1,4 +1,4 @@
-# The following tools are used with UMI-Reducer
+# Tools used with UMI-Reducer
 
 ## Samtools
 
