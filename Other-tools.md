@@ -20,7 +20,12 @@ tar -x samtools-1.X.tar
 
 
 ## Pysam
-
+Pysam is used in python to read the bam file that is input into UMI-Reducer.
+### How to install:
+Visit the Github for Pysam, https://github.com/pysam-developers/pysam. In the top right corner click on the green button that says "Clone or download." Copy the web URL that appears under that button then go back to the command line and enter the following:
+```
+git clone (paste URL)
+```
 ## Matplotlib
 
 ## Numpy
