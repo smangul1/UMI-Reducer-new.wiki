@@ -30,4 +30,4 @@ git clone (paste URL)
 
 ## Numpy
 
-##Feh
+## Feh
