@@ -15,8 +15,13 @@ bunzip2 samtools-1.X.tar.bz2
 ```
 and extract the file with:
 ```
-tar -x samtools-1.X.tar
+tar -xvf samtools-1.X.tar
 ```
+This will create a new directory called samtools-1.X. Change to this directory and enter
+```
+./configure
+```
+
 
 
 ## Pysam
