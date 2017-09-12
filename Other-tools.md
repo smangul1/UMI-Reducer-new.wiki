@@ -37,4 +37,4 @@ git clone (paste URL)
 
 ## Feh
 Feh is an image visualizing tool that is used to view the .png files output by UMI-Reducer
-###How to install:
+### How to install:
