@@ -31,9 +31,6 @@ Visit the Github for Pysam, https://github.com/pysam-developers/pysam. In the to
 ```
 git clone (paste URL)
 ```
-## Matplotlib
-
-## Numpy
 
 ## Feh
 Feh is an image visualizing tool that is used to view the .png files output by UMI-Reducer
