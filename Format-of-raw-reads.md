@@ -11,6 +11,7 @@ UMI-tools format:
 umi_tools has the customizable --bc-pattern option to identify the barcode and UMI in a read.
 
 9-Character UMI
+
 SRR2057595.941596_ACCGGTTTA
 
 Picard Tools format:
